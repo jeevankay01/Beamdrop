@@ -8,7 +8,7 @@ jobs:
       matrix:
         include:
           - { target: android, os: ubuntu-latest }
-          - { target: windows, os: windows-latest }
+          - { target: windows, os: windows-2022 }
           - { target: macos, os: macos-latest }
           - { target: ios, os: macos-latest }
     runs-on: ${{ matrix.os }}
