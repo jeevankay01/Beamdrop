@@ -1,0 +1,21 @@
+name: beamdrop
+description: Send files and text between Android, iOS, macOS and Windows on the same network.
+publish_to: none
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.6.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  bonsoir: ^5.1.0
+  file_picker: ^8.1.0
+  path_provider: ^2.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
